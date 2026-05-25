@@ -19,6 +19,7 @@
 <div id="c"></div>
 
 <div id="topbar">
+  <button id="mob-sb-btn" class="mob-menu-btn" onclick="toggleSb()" aria-label="Menu">☰</button>
   <div class="logo">
     <div class="logo-icon">🏭</div>
     <div>
@@ -29,21 +30,22 @@
   <div class="stats">
     <div class="stat"><div class="stat-v" id="sv-racks">0</div><div class="stat-l">Kệ hàng</div></div>
     <div class="stat"><div class="stat-v" id="sv-pallets">0</div><div class="stat-l">Pallet</div></div>
-    <div class="stat"><div class="stat-v" id="sv-cap">0%</div><div class="stat-l">Sử dụng</div></div>
-    <div class="stat"><div class="stat-v" id="sv-area">4800 m²</div><div class="stat-l">Diện tích</div></div>
+    <div class="stat stat-hide-sm"><div class="stat-v" id="sv-cap">0%</div><div class="stat-l">Sử dụng</div></div>
+    <div class="stat stat-hide-sm"><div class="stat-v" id="sv-area">4800 m²</div><div class="stat-l">Diện tích</div></div>
   </div>
   <div class="acts">
-    <button class="btn" id="b-edit" onclick="toggleEditMode()">🛠️ Map Editor</button>
-    <button class="btn on" id="bv-iso" onclick="camView('iso')">Isometric</button>
-    <button class="btn" id="bv-top" onclick="camView('top')">Trên xuống</button>
-    <button class="btn" id="bv-front" onclick="camView('front')">Mặt trước</button>
-    <button class="btn" id="bv-side" onclick="camView('side')">Mặt bên</button>
-    <button class="btn" id="b-anim" onclick="toggleAnim()">⏸ Robots</button>
+    <button class="btn acts-hide-sm" id="b-edit" onclick="toggleEditMode()">🛠️ Map Editor</button>
+    <button class="btn on" id="bv-iso" onclick="camView('iso')">Iso</button>
+    <button class="btn acts-hide-xs" id="bv-top" onclick="camView('top')">Trên xuống</button>
+    <button class="btn acts-hide-xs" id="bv-front" onclick="camView('front')">Mặt trước</button>
+    <button class="btn acts-hide-xs" id="bv-side" onclick="camView('side')">Mặt bên</button>
+    <button class="btn" id="b-anim" onclick="toggleAnim()">⏸ Robot</button>
     <button class="btn" id="b-route" onclick="toggleRoutePanel()">📦 Lộ trình</button>
   </div>
 </div>
 
 <div id="sb-tog" onclick="toggleSb()">❮</div>
+<div id="sb-overlay" onclick="toggleSb()"></div>
 
 <div id="sb">
   <div class="sec">
@@ -252,7 +254,7 @@
 <!-- Editor notification toast -->
 <div id="ed-notif"></div>
 
-<div id="hints">
+<div id="hints" class="hints-desktop">
   <div class="h"><kbd>Kéo chuột</kbd> Xoay</div>
   <div class="h"><kbd>Scroll</kbd> Zoom</div>
   <div class="h"><kbd>WASD / ↑↓←→</kbd> Di chuyển</div>
@@ -263,6 +265,13 @@
   <div id="hint-edit-mode" class="h" style="display:none"><kbd>R</kbd> Xoay kệ</div>
   <div class="h"><kbd>Click</kbd> Chọn kệ</div>
   <button class="h h-btn" onclick="document.getElementById('kb-help').classList.toggle('open')" title="Xem phím tắt">⌨️ Phím tắt</button>
+</div>
+
+<!-- Touch hints – mobile only -->
+<div id="hints-touch" class="hints-touch">
+  <div class="h"><span class="touch-icon">☝️</span> Nhấn để chọn kệ</div>
+  <div class="h"><span class="touch-icon">✌️</span> Vuốt để xoay / thu phóng</div>
+  <button class="h h-btn" onclick="toggleRoutePanel()">📦 Lộ trình</button>
 </div>
 
 <!-- Keyboard Help Overlay -->

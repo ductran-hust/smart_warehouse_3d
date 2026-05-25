@@ -331,3 +331,208 @@ body:has(#editor-panel:not(.hide)) #mm { right: 314px; }
   white-space: nowrap;
   box-shadow: 0 8px 28px rgba(0,0,0,.25);
 }
+
+/* ══════════════════════════════════════════════════════
+   RESPONSIVE – Mobile-first enhancements
+   ══════════════════════════════════════════════════════ */
+
+/* Hamburger button – hidden on desktop */
+.mob-menu-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 36px; height: 36px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: rgba(37,99,235,.08);
+  color: var(--text);
+  font-size: 18px;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background .2s;
+}
+.mob-menu-btn:hover { background: rgba(37,99,235,.18); }
+
+/* Sidebar overlay backdrop – hidden by default */
+#sb-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 185;
+  background: rgba(0,0,0,.45);
+  backdrop-filter: blur(3px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .3s;
+}
+#sb-overlay.show { opacity: 1; pointer-events: auto; }
+
+/* Touch hints – hidden on desktop, shown on mobile */
+.hints-touch {
+  display: none;
+  position: fixed;
+  bottom: 16px; left: 50%;
+  transform: translateX(-50%);
+  background: rgba(255,255,255,.88);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 7px 16px;
+  font-size: 11px;
+  color: var(--muted);
+  gap: 14px;
+  align-items: center;
+  z-index: 100;
+  flex-wrap: wrap;
+  max-width: calc(100vw - 24px);
+  justify-content: center;
+}
+.touch-icon { font-size: 14px; }
+
+/* ── Tablet (641–1024px) ───────────────────────────── */
+@media (max-width: 1024px) {
+  .stats { gap: 16px; }
+  .acts { gap: 5px; flex-wrap: wrap; justify-content: flex-end; }
+  .btn { padding: 5px 10px; font-size: 11px; }
+  #sb { width: 240px; }
+  #sb.hide { transform: translateX(-240px); }
+  #sb-tog { left: 240px; }
+  #sb-tog.hide { left: 0; }
+  #editor-panel { left: 240px; }
+}
+
+/* ── Phone (≤ 640px) ─────────────────────────────── */
+@media (max-width: 640px) {
+  /* Show hamburger, hide sidebar arrow */
+  .mob-menu-btn { display: flex; }
+  #sb-tog { display: none !important; }
+  #sb-overlay { display: block; }
+
+  /* Topbar */
+  #topbar {
+    height: 52px;
+    padding: 0 10px;
+    gap: 6px;
+  }
+  .logo-sub { display: none; }
+  .logo-name { font-size: 13px; }
+  .logo-icon { width: 28px; height: 28px; font-size: 14px; border-radius: 7px; }
+  .logo { gap: 7px; flex-shrink: 0; }
+
+  /* Stats – hide 3rd & 4th on phone */
+  .stats { gap: 10px; flex-shrink: 0; }
+  .stat-hide-sm { display: none; }
+  .stat-v { font-size: 15px; }
+  .stat-l { font-size: 9px; }
+
+  /* Action buttons – horizontal scroll strip */
+  .acts {
+    overflow-x: auto;
+    gap: 5px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    flex-shrink: 1;
+    min-width: 0;
+  }
+  .acts::-webkit-scrollbar { display: none; }
+  .btn { padding: 5px 9px; font-size: 11px; white-space: nowrap; flex-shrink: 0; }
+  .acts-hide-sm { display: none !important; }
+  .acts-hide-xs { display: none !important; }
+
+  /* Sidebar – full-height overlay */
+  #sb {
+    width: min(85vw, 300px);
+    top: 0;
+    bottom: 0;
+    z-index: 200;
+    box-shadow: 6px 0 40px rgba(0,0,0,.28);
+    padding-top: 52px; /* below topbar visual space */
+  }
+  #sb.hide { transform: translateX(min(-85vw, -300px)); }
+
+  /* Canvas shifts down slightly for smaller topbar */
+  #c { top: 0; }
+
+  /* Hide keyboard hints entirely (no keyboard on phone) */
+  .hints-desktop { display: none !important; }
+
+  /* Show touch-specific hints */
+  .hints-touch { display: flex; bottom: 12px; }
+
+  /* Hide minimap – too small on phone */
+  #mm { display: none !important; }
+
+  /* Route planner – bottom sheet */
+  #route-panel {
+    top: auto;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 72vh;
+    max-height: 72vh;
+    transform: translateY(100%);
+    border-left: none;
+    border-top: 1px solid var(--border);
+    border-radius: 20px 20px 0 0;
+    box-shadow: 0 -8px 40px rgba(37,99,235,.14);
+  }
+  #route-panel.open { transform: translateY(0); }
+  /* Drag handle indicator */
+  #route-panel::before {
+    content: '';
+    display: block;
+    width: 36px; height: 4px;
+    background: var(--border);
+    border-radius: 2px;
+    margin: 10px auto 0;
+    flex-shrink: 0;
+  }
+  /* Remove minimap shift when route panel opens */
+  #route-panel.open ~ #mm { right: 14px; }
+  body:has(#route-panel.open) #mm { right: 14px; }
+
+  /* Editor panel – full-width from top */
+  #editor-panel {
+    top: 52px;
+    left: 0;
+    right: 0;
+    width: 100%;
+    border-radius: 0 0 16px 16px;
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+    max-height: 58vh;
+    overflow-y: auto;
+    box-shadow: 0 6px 30px rgba(37,99,235,.14);
+  }
+  /* Editor panel grid adjustments */
+  .ed-stats { grid-template-columns: repeat(4, 1fr); }
+  .ed-tools { grid-template-columns: 1fr 1fr; }
+
+  /* Toast notification */
+  #ed-notif { bottom: 70px; font-size: 12px; padding: 9px 18px; }
+
+  /* Keyboard help – full-width on mobile */
+  #kb-help {
+    width: calc(100vw - 20px);
+    bottom: 10px;
+  }
+  .kb-body { columns: 1; }
+
+  /* Tooltip – pin to bottom center on mobile */
+  #tt {
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    top: auto !important;
+    bottom: 70px;
+    min-width: min(260px, 90vw);
+  }
+}
+
+/* ── Very small phones (≤ 380px) ──────────────────── */
+@media (max-width: 380px) {
+  .stats { display: none; }
+  .logo { flex: 0 0 auto; }
+  .acts { flex: 1; }
+  #topbar { gap: 8px; }
+}

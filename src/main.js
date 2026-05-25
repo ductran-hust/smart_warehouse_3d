@@ -560,13 +560,21 @@ G.filterZone = z => { document.querySelectorAll('.zc').forEach(el => el.classLis
 G.setBright = v => { document.getElementById('vbright').textContent = v + '%'; renderer.toneMappingExposure = .25 + (v / 100) * 1.5; };
 G.setFog = v => { document.getElementById('vfog').textContent = v + '%'; scene.fog.density = .001 + (v / 100) * .035; };
 G.setSpeed = v => { robotSpeed = v / 5; document.getElementById('vspeed').textContent = robotSpeed.toFixed(1) + 'x'; };
-let sbOpen = true;
+let sbOpen = window.innerWidth > 640; // start closed on phone
 G.toggleSb = () => {
   sbOpen = !sbOpen;
   document.getElementById('sb').classList.toggle('hide', !sbOpen);
   const t = document.getElementById('sb-tog');
   t.textContent = sbOpen ? '❮' : '❯'; t.classList.toggle('hide', !sbOpen);
+  // Show/hide overlay on mobile
+  const overlay = document.getElementById('sb-overlay');
+  if (overlay) overlay.classList.toggle('show', sbOpen);
 };
+// Apply initial sidebar state on mobile
+if (!sbOpen) {
+  document.getElementById('sb')?.classList.add('hide');
+  document.getElementById('sb-tog')?.classList.add('hide');
+}
 
 
 function drawMinimap() {
