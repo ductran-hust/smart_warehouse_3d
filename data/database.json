@@ -1,0 +1,4167 @@
+{
+  "rackTypes": {
+    "TYPE_STD": {
+      "RW": 2.6,
+      "RD": 1.0,
+      "RH": 7,
+      "RL": 3
+    },
+    "TYPE_HEAVY": {
+      "RW": 3.6,
+      "RD": 1.2,
+      "RH": 5,
+      "RL": 2
+    }
+  },
+  "racks": [
+    {
+      "id": "A-01",
+      "zone": "A",
+      "type": "TYPE_STD",
+      "position": {
+        "x": -13.3,
+        "y": 0,
+        "z": -21
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "A-02",
+      "zone": "A",
+      "type": "TYPE_STD",
+      "position": {
+        "x": -9.5,
+        "y": 0,
+        "z": -21
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "A-03",
+      "zone": "A",
+      "type": "TYPE_STD",
+      "position": {
+        "x": -5.7,
+        "y": 0,
+        "z": -21
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "B-04",
+      "zone": "B",
+      "type": "TYPE_STD",
+      "position": {
+        "x": -1.9,
+        "y": 0,
+        "z": -21
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "B-05",
+      "zone": "B",
+      "type": "TYPE_STD",
+      "position": {
+        "x": 1.9,
+        "y": 0,
+        "z": -21
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "C-06",
+      "zone": "C",
+      "type": "TYPE_STD",
+      "position": {
+        "x": 5.7,
+        "y": 0,
+        "z": -21
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "C-07",
+      "zone": "C",
+      "type": "TYPE_HEAVY",
+      "position": {
+        "x": 9.5,
+        "y": 0,
+        "z": -21
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "C-08",
+      "zone": "C",
+      "type": "TYPE_STD",
+      "position": {
+        "x": 13.3,
+        "y": 0,
+        "z": -21
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "A-09",
+      "zone": "A",
+      "type": "TYPE_STD",
+      "position": {
+        "x": -13.3,
+        "y": 0,
+        "z": -18
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "A-10",
+      "zone": "A",
+      "type": "TYPE_STD",
+      "position": {
+        "x": -9.5,
+        "y": 0,
+        "z": -18
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "A-11",
+      "zone": "A",
+      "type": "TYPE_STD",
+      "position": {
+        "x": -5.7,
+        "y": 0,
+        "z": -18
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "B-12",
+      "zone": "B",
+      "type": "TYPE_STD",
+      "position": {
+        "x": -1.9,
+        "y": 0,
+        "z": -18
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "B-13",
+      "zone": "B",
+      "type": "TYPE_STD",
+      "position": {
+        "x": 1.9,
+        "y": 0,
+        "z": -18
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "C-14",
+      "zone": "C",
+      "type": "TYPE_HEAVY",
+      "position": {
+        "x": 5.7,
+        "y": 0,
+        "z": -18
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "C-15",
+      "zone": "C",
+      "type": "TYPE_STD",
+      "position": {
+        "x": 9.5,
+        "y": 0,
+        "z": -18
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "C-16",
+      "zone": "C",
+      "type": "TYPE_STD",
+      "position": {
+        "x": 13.3,
+        "y": 0,
+        "z": -18
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "A-17",
+      "zone": "A",
+      "type": "TYPE_STD",
+      "position": {
+        "x": -13.3,
+        "y": 0,
+        "z": -7
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "A-18",
+      "zone": "A",
+      "type": "TYPE_STD",
+      "position": {
+        "x": -9.5,
+        "y": 0,
+        "z": -7
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "A-19",
+      "zone": "A",
+      "type": "TYPE_STD",
+      "position": {
+        "x": -5.7,
+        "y": 0,
+        "z": -7
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "B-20",
+      "zone": "B",
+      "type": "TYPE_STD",
+      "position": {
+        "x": -1.9,
+        "y": 0,
+        "z": -7
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "B-21",
+      "zone": "B",
+      "type": "TYPE_HEAVY",
+      "position": {
+        "x": 1.9,
+        "y": 0,
+        "z": -7
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "C-22",
+      "zone": "C",
+      "type": "TYPE_STD",
+      "position": {
+        "x": 5.7,
+        "y": 0,
+        "z": -7
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "C-23",
+      "zone": "C",
+      "type": "TYPE_STD",
+      "position": {
+        "x": 9.5,
+        "y": 0,
+        "z": -7
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "C-24",
+      "zone": "C",
+      "type": "TYPE_STD",
+      "position": {
+        "x": 13.3,
+        "y": 0,
+        "z": -7
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "A-25",
+      "zone": "A",
+      "type": "TYPE_STD",
+      "position": {
+        "x": -13.3,
+        "y": 0,
+        "z": -4
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "A-26",
+      "zone": "A",
+      "type": "TYPE_STD",
+      "position": {
+        "x": -9.5,
+        "y": 0,
+        "z": -4
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "A-27",
+      "zone": "A",
+      "type": "TYPE_STD",
+      "position": {
+        "x": -5.7,
+        "y": 0,
+        "z": -4
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "B-28",
+      "zone": "B",
+      "type": "TYPE_HEAVY",
+      "position": {
+        "x": -1.9,
+        "y": 0,
+        "z": -4
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "B-29",
+      "zone": "B",
+      "type": "TYPE_STD",
+      "position": {
+        "x": 1.9,
+        "y": 0,
+        "z": -4
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "C-30",
+      "zone": "C",
+      "type": "TYPE_STD",
+      "position": {
+        "x": 5.7,
+        "y": 0,
+        "z": -4
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "C-31",
+      "zone": "C",
+      "type": "TYPE_STD",
+      "position": {
+        "x": 9.5,
+        "y": 0,
+        "z": -4
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "C-32",
+      "zone": "C",
+      "type": "TYPE_STD",
+      "position": {
+        "x": 13.3,
+        "y": 0,
+        "z": -4
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "A-33",
+      "zone": "A",
+      "type": "TYPE_STD",
+      "position": {
+        "x": -13.3,
+        "y": 0,
+        "z": 4
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "A-34",
+      "zone": "A",
+      "type": "TYPE_STD",
+      "position": {
+        "x": -9.5,
+        "y": 0,
+        "z": 4
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "A-35",
+      "zone": "A",
+      "type": "TYPE_HEAVY",
+      "position": {
+        "x": -5.7,
+        "y": 0,
+        "z": 4
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "B-36",
+      "zone": "B",
+      "type": "TYPE_STD",
+      "position": {
+        "x": -1.9,
+        "y": 0,
+        "z": 4
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "B-37",
+      "zone": "B",
+      "type": "TYPE_STD",
+      "position": {
+        "x": 1.9,
+        "y": 0,
+        "z": 4
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "C-38",
+      "zone": "C",
+      "type": "TYPE_STD",
+      "position": {
+        "x": 5.7,
+        "y": 0,
+        "z": 4
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "C-39",
+      "zone": "C",
+      "type": "TYPE_STD",
+      "position": {
+        "x": 9.5,
+        "y": 0,
+        "z": 4
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "C-40",
+      "zone": "C",
+      "type": "TYPE_STD",
+      "position": {
+        "x": 13.3,
+        "y": 0,
+        "z": 4
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "A-41",
+      "zone": "A",
+      "type": "TYPE_STD",
+      "position": {
+        "x": -13.3,
+        "y": 0,
+        "z": 7
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "A-42",
+      "zone": "A",
+      "type": "TYPE_HEAVY",
+      "position": {
+        "x": -9.5,
+        "y": 0,
+        "z": 7
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "A-43",
+      "zone": "A",
+      "type": "TYPE_STD",
+      "position": {
+        "x": -5.7,
+        "y": 0,
+        "z": 7
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "B-44",
+      "zone": "B",
+      "type": "TYPE_STD",
+      "position": {
+        "x": -1.9,
+        "y": 0,
+        "z": 7
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "B-45",
+      "zone": "B",
+      "type": "TYPE_STD",
+      "position": {
+        "x": 1.9,
+        "y": 0,
+        "z": 7
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "C-46",
+      "zone": "C",
+      "type": "TYPE_STD",
+      "position": {
+        "x": 5.7,
+        "y": 0,
+        "z": 7
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "C-47",
+      "zone": "C",
+      "type": "TYPE_STD",
+      "position": {
+        "x": 9.5,
+        "y": 0,
+        "z": 7
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "C-48",
+      "zone": "C",
+      "type": "TYPE_STD",
+      "position": {
+        "x": 13.3,
+        "y": 0,
+        "z": 7
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "A-49",
+      "zone": "A",
+      "type": "TYPE_HEAVY",
+      "position": {
+        "x": -13.3,
+        "y": 0,
+        "z": 18
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "A-50",
+      "zone": "A",
+      "type": "TYPE_STD",
+      "position": {
+        "x": -9.5,
+        "y": 0,
+        "z": 18
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "A-51",
+      "zone": "A",
+      "type": "TYPE_STD",
+      "position": {
+        "x": -5.7,
+        "y": 0,
+        "z": 18
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "B-52",
+      "zone": "B",
+      "type": "TYPE_STD",
+      "position": {
+        "x": -1.9,
+        "y": 0,
+        "z": 18
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "B-53",
+      "zone": "B",
+      "type": "TYPE_STD",
+      "position": {
+        "x": 1.9,
+        "y": 0,
+        "z": 18
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "C-54",
+      "zone": "C",
+      "type": "TYPE_STD",
+      "position": {
+        "x": 5.7,
+        "y": 0,
+        "z": 18
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "C-55",
+      "zone": "C",
+      "type": "TYPE_STD",
+      "position": {
+        "x": 9.5,
+        "y": 0,
+        "z": 18
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "C-56",
+      "zone": "C",
+      "type": "TYPE_HEAVY",
+      "position": {
+        "x": 13.3,
+        "y": 0,
+        "z": 18
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "A-57",
+      "zone": "A",
+      "type": "TYPE_STD",
+      "position": {
+        "x": -13.3,
+        "y": 0,
+        "z": 21
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "A-58",
+      "zone": "A",
+      "type": "TYPE_STD",
+      "position": {
+        "x": -9.5,
+        "y": 0,
+        "z": 21
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "A-59",
+      "zone": "A",
+      "type": "TYPE_STD",
+      "position": {
+        "x": -5.7,
+        "y": 0,
+        "z": 21
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "B-60",
+      "zone": "B",
+      "type": "TYPE_STD",
+      "position": {
+        "x": -1.9,
+        "y": 0,
+        "z": 21
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "B-61",
+      "zone": "B",
+      "type": "TYPE_STD",
+      "position": {
+        "x": 1.9,
+        "y": 0,
+        "z": 21
+      },
+      "rotationY": 0
+    },
+    {
+      "id": "C-62",
+      "zone": "C",
+      "type": "TYPE_STD",
+      "position": {
+        "x": 5.7,
+        "y": 0,
+        "z": 21
+      },
+      "rotationY": 90
+    },
+    {
+      "id": "C-63",
+      "zone": "C",
+      "type": "TYPE_HEAVY",
+      "position": {
+        "x": 9.5,
+        "y": 0,
+        "z": 21
+      },
+      "rotationY": 90
+    },
+    {
+      "id": "C-64",
+      "zone": "C",
+      "type": "TYPE_STD",
+      "position": {
+        "x": 13.3,
+        "y": 0,
+        "z": 21
+      },
+      "rotationY": 90
+    }
+  ],
+  "inventory": [
+    {
+      "id": "PAL-0001",
+      "rackId": "A-01",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "69%",
+      "boxHeight": 0.47,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0002",
+      "rackId": "A-01",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Kim khí",
+      "capacity": "61%",
+      "boxHeight": 0.44,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0003",
+      "rackId": "A-01",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "May mặc",
+      "capacity": "88%",
+      "boxHeight": 0.84,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0004",
+      "rackId": "A-01",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "92%",
+      "boxHeight": 0.38,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0005",
+      "rackId": "A-01",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thiết bị",
+      "capacity": "71%",
+      "boxHeight": 0.52,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0006",
+      "rackId": "A-02",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thực phẩm",
+      "capacity": "75%",
+      "boxHeight": 0.61,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0007",
+      "rackId": "A-02",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Điện tử",
+      "capacity": "89%",
+      "boxHeight": 0.73,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0008",
+      "rackId": "A-02",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thực phẩm",
+      "capacity": "82%",
+      "boxHeight": 0.92,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0009",
+      "rackId": "A-02",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "May mặc",
+      "capacity": "88%",
+      "boxHeight": 0.41,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0010",
+      "rackId": "A-02",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thực phẩm",
+      "capacity": "94%",
+      "boxHeight": 0.94,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0011",
+      "rackId": "A-02",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thiết bị",
+      "capacity": "66%",
+      "boxHeight": 0.61,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0012",
+      "rackId": "A-03",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Dược phẩm",
+      "capacity": "81%",
+      "boxHeight": 0.54,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0013",
+      "rackId": "A-03",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "May mặc",
+      "capacity": "87%",
+      "boxHeight": 0.93,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0014",
+      "rackId": "A-03",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Điện tử",
+      "capacity": "92%",
+      "boxHeight": 0.64,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0015",
+      "rackId": "A-03",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "May mặc",
+      "capacity": "86%",
+      "boxHeight": 0.64,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0016",
+      "rackId": "A-03",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Dược phẩm",
+      "capacity": "70%",
+      "boxHeight": 0.54,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0017",
+      "rackId": "B-04",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Kim khí",
+      "capacity": "95%",
+      "boxHeight": 0.64,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0018",
+      "rackId": "B-04",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "63%",
+      "boxHeight": 0.41,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0019",
+      "rackId": "B-04",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thực phẩm",
+      "capacity": "75%",
+      "boxHeight": 0.77,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0020",
+      "rackId": "B-04",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Điện tử",
+      "capacity": "87%",
+      "boxHeight": 0.45,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0021",
+      "rackId": "B-04",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thiết bị",
+      "capacity": "64%",
+      "boxHeight": 0.66,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0022",
+      "rackId": "B-05",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Dược phẩm",
+      "capacity": "80%",
+      "boxHeight": 0.45,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0023",
+      "rackId": "B-05",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Dược phẩm",
+      "capacity": "74%",
+      "boxHeight": 0.49,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0024",
+      "rackId": "B-05",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thiết bị",
+      "capacity": "79%",
+      "boxHeight": 0.45,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0025",
+      "rackId": "B-05",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "May mặc",
+      "capacity": "62%",
+      "boxHeight": 0.95,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0026",
+      "rackId": "B-05",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "92%",
+      "boxHeight": 1.02,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0027",
+      "rackId": "B-05",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Dược phẩm",
+      "capacity": "86%",
+      "boxHeight": 1.0,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0028",
+      "rackId": "C-06",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "May mặc",
+      "capacity": "97%",
+      "boxHeight": 0.87,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0029",
+      "rackId": "C-06",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Kim khí",
+      "capacity": "99%",
+      "boxHeight": 0.8,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0030",
+      "rackId": "C-06",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thực phẩm",
+      "capacity": "69%",
+      "boxHeight": 0.42,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0031",
+      "rackId": "C-06",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Điện tử",
+      "capacity": "62%",
+      "boxHeight": 0.79,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0032",
+      "rackId": "C-06",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thiết bị",
+      "capacity": "62%",
+      "boxHeight": 0.53,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0033",
+      "rackId": "C-07",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Dược phẩm",
+      "capacity": "88%",
+      "boxHeight": 0.95,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0034",
+      "rackId": "C-07",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "92%",
+      "boxHeight": 0.5,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0035",
+      "rackId": "C-07",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Kim khí",
+      "capacity": "78%",
+      "boxHeight": 0.85,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0036",
+      "rackId": "C-08",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Điện tử",
+      "capacity": "76%",
+      "boxHeight": 0.6,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0037",
+      "rackId": "C-08",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "May mặc",
+      "capacity": "67%",
+      "boxHeight": 0.67,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0038",
+      "rackId": "C-08",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "69%",
+      "boxHeight": 0.98,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0039",
+      "rackId": "C-08",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Điện tử",
+      "capacity": "86%",
+      "boxHeight": 0.73,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0040",
+      "rackId": "A-09",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Dược phẩm",
+      "capacity": "76%",
+      "boxHeight": 0.69,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0041",
+      "rackId": "A-09",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Dược phẩm",
+      "capacity": "75%",
+      "boxHeight": 1.02,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0042",
+      "rackId": "A-09",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "76%",
+      "boxHeight": 1.0,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0043",
+      "rackId": "A-09",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Dược phẩm",
+      "capacity": "67%",
+      "boxHeight": 0.52,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0044",
+      "rackId": "A-09",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thiết bị",
+      "capacity": "62%",
+      "boxHeight": 0.76,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0045",
+      "rackId": "A-10",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Điện tử",
+      "capacity": "98%",
+      "boxHeight": 0.43,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0046",
+      "rackId": "A-10",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "May mặc",
+      "capacity": "76%",
+      "boxHeight": 0.99,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0047",
+      "rackId": "A-10",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thực phẩm",
+      "capacity": "76%",
+      "boxHeight": 0.76,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0048",
+      "rackId": "A-10",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "May mặc",
+      "capacity": "86%",
+      "boxHeight": 0.58,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0049",
+      "rackId": "A-10",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "78%",
+      "boxHeight": 0.98,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0050",
+      "rackId": "A-10",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "84%",
+      "boxHeight": 0.75,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0051",
+      "rackId": "A-11",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Dược phẩm",
+      "capacity": "97%",
+      "boxHeight": 0.95,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0052",
+      "rackId": "A-11",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "66%",
+      "boxHeight": 0.92,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0053",
+      "rackId": "A-11",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "97%",
+      "boxHeight": 0.45,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0054",
+      "rackId": "A-11",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thực phẩm",
+      "capacity": "95%",
+      "boxHeight": 0.86,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0055",
+      "rackId": "A-11",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "May mặc",
+      "capacity": "88%",
+      "boxHeight": 0.51,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0056",
+      "rackId": "B-12",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "70%",
+      "boxHeight": 0.97,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0057",
+      "rackId": "B-12",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Điện tử",
+      "capacity": "60%",
+      "boxHeight": 0.88,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0058",
+      "rackId": "B-12",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Dược phẩm",
+      "capacity": "89%",
+      "boxHeight": 0.74,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0059",
+      "rackId": "B-12",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thực phẩm",
+      "capacity": "63%",
+      "boxHeight": 0.95,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0060",
+      "rackId": "B-12",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thiết bị",
+      "capacity": "83%",
+      "boxHeight": 0.48,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0061",
+      "rackId": "B-13",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thiết bị",
+      "capacity": "68%",
+      "boxHeight": 0.54,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0062",
+      "rackId": "B-13",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Dược phẩm",
+      "capacity": "97%",
+      "boxHeight": 0.53,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0063",
+      "rackId": "B-13",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Kim khí",
+      "capacity": "60%",
+      "boxHeight": 0.86,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0064",
+      "rackId": "B-13",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "May mặc",
+      "capacity": "70%",
+      "boxHeight": 0.89,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0065",
+      "rackId": "C-14",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "May mặc",
+      "capacity": "67%",
+      "boxHeight": 0.98,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0066",
+      "rackId": "C-14",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "May mặc",
+      "capacity": "60%",
+      "boxHeight": 0.51,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0067",
+      "rackId": "C-14",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "74%",
+      "boxHeight": 0.71,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0068",
+      "rackId": "C-15",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Điện tử",
+      "capacity": "64%",
+      "boxHeight": 1.01,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0069",
+      "rackId": "C-15",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Điện tử",
+      "capacity": "64%",
+      "boxHeight": 0.66,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0070",
+      "rackId": "C-15",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Kim khí",
+      "capacity": "84%",
+      "boxHeight": 0.71,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0071",
+      "rackId": "C-15",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "61%",
+      "boxHeight": 0.66,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0072",
+      "rackId": "C-15",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thiết bị",
+      "capacity": "77%",
+      "boxHeight": 1.0,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0073",
+      "rackId": "C-15",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thực phẩm",
+      "capacity": "88%",
+      "boxHeight": 0.58,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0074",
+      "rackId": "C-16",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thiết bị",
+      "capacity": "76%",
+      "boxHeight": 0.57,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0075",
+      "rackId": "C-16",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Dược phẩm",
+      "capacity": "84%",
+      "boxHeight": 0.58,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0076",
+      "rackId": "C-16",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "71%",
+      "boxHeight": 0.66,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0077",
+      "rackId": "C-16",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "77%",
+      "boxHeight": 0.82,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0078",
+      "rackId": "C-16",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thực phẩm",
+      "capacity": "71%",
+      "boxHeight": 0.81,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0079",
+      "rackId": "A-17",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "May mặc",
+      "capacity": "86%",
+      "boxHeight": 0.53,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0080",
+      "rackId": "A-17",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Điện tử",
+      "capacity": "69%",
+      "boxHeight": 0.69,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0081",
+      "rackId": "A-17",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "76%",
+      "boxHeight": 0.79,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0082",
+      "rackId": "A-17",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "75%",
+      "boxHeight": 0.48,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0083",
+      "rackId": "A-17",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Kim khí",
+      "capacity": "68%",
+      "boxHeight": 0.9,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0084",
+      "rackId": "A-17",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Điện tử",
+      "capacity": "82%",
+      "boxHeight": 0.98,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0085",
+      "rackId": "A-18",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "84%",
+      "boxHeight": 0.85,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0086",
+      "rackId": "A-18",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Dược phẩm",
+      "capacity": "89%",
+      "boxHeight": 0.69,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0087",
+      "rackId": "A-18",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "90%",
+      "boxHeight": 0.72,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0088",
+      "rackId": "A-18",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "63%",
+      "boxHeight": 0.57,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0089",
+      "rackId": "A-19",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thực phẩm",
+      "capacity": "65%",
+      "boxHeight": 0.53,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0090",
+      "rackId": "A-19",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thực phẩm",
+      "capacity": "76%",
+      "boxHeight": 0.6,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0091",
+      "rackId": "A-19",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "May mặc",
+      "capacity": "93%",
+      "boxHeight": 0.63,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0092",
+      "rackId": "A-19",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Kim khí",
+      "capacity": "79%",
+      "boxHeight": 0.99,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0093",
+      "rackId": "A-19",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Kim khí",
+      "capacity": "81%",
+      "boxHeight": 0.86,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0094",
+      "rackId": "A-19",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "68%",
+      "boxHeight": 0.66,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0095",
+      "rackId": "B-20",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Dược phẩm",
+      "capacity": "93%",
+      "boxHeight": 0.98,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0096",
+      "rackId": "B-20",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Kim khí",
+      "capacity": "83%",
+      "boxHeight": 0.81,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0097",
+      "rackId": "B-20",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Dược phẩm",
+      "capacity": "62%",
+      "boxHeight": 0.63,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0098",
+      "rackId": "B-20",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thiết bị",
+      "capacity": "90%",
+      "boxHeight": 0.63,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0099",
+      "rackId": "B-21",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "93%",
+      "boxHeight": 0.69,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0100",
+      "rackId": "B-21",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thiết bị",
+      "capacity": "68%",
+      "boxHeight": 0.42,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0101",
+      "rackId": "B-21",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Điện tử",
+      "capacity": "97%",
+      "boxHeight": 0.51,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0102",
+      "rackId": "C-22",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "86%",
+      "boxHeight": 0.75,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0103",
+      "rackId": "C-22",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thiết bị",
+      "capacity": "66%",
+      "boxHeight": 0.77,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0104",
+      "rackId": "C-22",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Dược phẩm",
+      "capacity": "98%",
+      "boxHeight": 0.45,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0105",
+      "rackId": "C-22",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Kim khí",
+      "capacity": "97%",
+      "boxHeight": 0.51,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0106",
+      "rackId": "C-22",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thực phẩm",
+      "capacity": "87%",
+      "boxHeight": 0.58,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0107",
+      "rackId": "C-23",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Điện tử",
+      "capacity": "73%",
+      "boxHeight": 0.66,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0108",
+      "rackId": "C-23",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Điện tử",
+      "capacity": "93%",
+      "boxHeight": 0.91,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0109",
+      "rackId": "C-23",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Dược phẩm",
+      "capacity": "77%",
+      "boxHeight": 0.86,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0110",
+      "rackId": "C-23",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "78%",
+      "boxHeight": 0.92,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0111",
+      "rackId": "C-23",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "May mặc",
+      "capacity": "93%",
+      "boxHeight": 0.44,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0112",
+      "rackId": "C-24",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "82%",
+      "boxHeight": 0.81,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0113",
+      "rackId": "C-24",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thiết bị",
+      "capacity": "67%",
+      "boxHeight": 0.52,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0114",
+      "rackId": "C-24",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "95%",
+      "boxHeight": 0.84,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0115",
+      "rackId": "C-24",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "May mặc",
+      "capacity": "63%",
+      "boxHeight": 0.85,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0116",
+      "rackId": "C-24",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "85%",
+      "boxHeight": 0.7,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0117",
+      "rackId": "C-24",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "68%",
+      "boxHeight": 0.83,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0118",
+      "rackId": "A-25",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "82%",
+      "boxHeight": 0.6,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0119",
+      "rackId": "A-25",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thiết bị",
+      "capacity": "88%",
+      "boxHeight": 0.56,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0120",
+      "rackId": "A-25",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "May mặc",
+      "capacity": "72%",
+      "boxHeight": 0.86,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0121",
+      "rackId": "A-25",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "May mặc",
+      "capacity": "68%",
+      "boxHeight": 0.69,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0122",
+      "rackId": "A-25",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thực phẩm",
+      "capacity": "93%",
+      "boxHeight": 0.57,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0123",
+      "rackId": "A-25",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Điện tử",
+      "capacity": "88%",
+      "boxHeight": 0.46,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0124",
+      "rackId": "A-26",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "64%",
+      "boxHeight": 0.39,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0125",
+      "rackId": "A-26",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "73%",
+      "boxHeight": 1.01,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0126",
+      "rackId": "A-26",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thực phẩm",
+      "capacity": "92%",
+      "boxHeight": 0.64,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0127",
+      "rackId": "A-27",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Dược phẩm",
+      "capacity": "65%",
+      "boxHeight": 0.75,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0128",
+      "rackId": "A-27",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thực phẩm",
+      "capacity": "82%",
+      "boxHeight": 0.65,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0129",
+      "rackId": "A-27",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Kim khí",
+      "capacity": "78%",
+      "boxHeight": 0.67,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0130",
+      "rackId": "A-27",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "82%",
+      "boxHeight": 0.42,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0131",
+      "rackId": "A-27",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "May mặc",
+      "capacity": "85%",
+      "boxHeight": 0.55,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0132",
+      "rackId": "B-28",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Dược phẩm",
+      "capacity": "60%",
+      "boxHeight": 0.67,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0133",
+      "rackId": "B-28",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Điện tử",
+      "capacity": "69%",
+      "boxHeight": 0.84,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0134",
+      "rackId": "B-28",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thực phẩm",
+      "capacity": "87%",
+      "boxHeight": 0.98,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0135",
+      "rackId": "B-28",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Kim khí",
+      "capacity": "64%",
+      "boxHeight": 0.53,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0136",
+      "rackId": "B-29",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thực phẩm",
+      "capacity": "62%",
+      "boxHeight": 0.9,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0137",
+      "rackId": "B-29",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "64%",
+      "boxHeight": 0.83,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0138",
+      "rackId": "B-29",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "77%",
+      "boxHeight": 0.77,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0139",
+      "rackId": "B-29",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "61%",
+      "boxHeight": 0.53,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0140",
+      "rackId": "B-29",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "83%",
+      "boxHeight": 0.88,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0141",
+      "rackId": "C-30",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "67%",
+      "boxHeight": 0.76,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0142",
+      "rackId": "C-30",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thực phẩm",
+      "capacity": "78%",
+      "boxHeight": 0.65,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0143",
+      "rackId": "C-30",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Dược phẩm",
+      "capacity": "73%",
+      "boxHeight": 0.83,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0144",
+      "rackId": "C-30",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Điện tử",
+      "capacity": "78%",
+      "boxHeight": 0.58,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0145",
+      "rackId": "C-30",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Điện tử",
+      "capacity": "86%",
+      "boxHeight": 0.73,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0146",
+      "rackId": "C-30",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thiết bị",
+      "capacity": "84%",
+      "boxHeight": 0.7,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0147",
+      "rackId": "C-31",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "May mặc",
+      "capacity": "70%",
+      "boxHeight": 0.47,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0148",
+      "rackId": "C-31",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thực phẩm",
+      "capacity": "61%",
+      "boxHeight": 0.79,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0149",
+      "rackId": "C-31",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "82%",
+      "boxHeight": 0.74,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0150",
+      "rackId": "C-31",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "97%",
+      "boxHeight": 0.8,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0151",
+      "rackId": "C-31",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "76%",
+      "boxHeight": 0.69,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0152",
+      "rackId": "C-32",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Dược phẩm",
+      "capacity": "75%",
+      "boxHeight": 0.98,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0153",
+      "rackId": "C-32",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thực phẩm",
+      "capacity": "71%",
+      "boxHeight": 0.89,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0154",
+      "rackId": "C-32",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Điện tử",
+      "capacity": "71%",
+      "boxHeight": 0.57,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0155",
+      "rackId": "C-32",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Dược phẩm",
+      "capacity": "77%",
+      "boxHeight": 0.69,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0156",
+      "rackId": "C-32",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "97%",
+      "boxHeight": 0.95,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0157",
+      "rackId": "C-32",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Kim khí",
+      "capacity": "69%",
+      "boxHeight": 0.88,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0158",
+      "rackId": "A-33",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Kim khí",
+      "capacity": "99%",
+      "boxHeight": 0.9,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0159",
+      "rackId": "A-33",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "98%",
+      "boxHeight": 0.46,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0160",
+      "rackId": "A-33",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thực phẩm",
+      "capacity": "94%",
+      "boxHeight": 0.67,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0161",
+      "rackId": "A-33",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Điện tử",
+      "capacity": "88%",
+      "boxHeight": 0.65,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0162",
+      "rackId": "A-33",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thực phẩm",
+      "capacity": "78%",
+      "boxHeight": 1.01,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0163",
+      "rackId": "A-34",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thực phẩm",
+      "capacity": "94%",
+      "boxHeight": 0.93,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0164",
+      "rackId": "A-34",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thiết bị",
+      "capacity": "85%",
+      "boxHeight": 0.96,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0165",
+      "rackId": "A-34",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thực phẩm",
+      "capacity": "69%",
+      "boxHeight": 0.82,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0166",
+      "rackId": "A-34",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thực phẩm",
+      "capacity": "77%",
+      "boxHeight": 0.44,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0167",
+      "rackId": "A-34",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "66%",
+      "boxHeight": 0.57,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0168",
+      "rackId": "A-35",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "74%",
+      "boxHeight": 0.66,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0169",
+      "rackId": "A-35",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Dược phẩm",
+      "capacity": "66%",
+      "boxHeight": 0.43,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0170",
+      "rackId": "A-35",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "96%",
+      "boxHeight": 0.47,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0171",
+      "rackId": "A-35",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "70%",
+      "boxHeight": 0.39,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0172",
+      "rackId": "B-36",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Dược phẩm",
+      "capacity": "62%",
+      "boxHeight": 0.99,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0173",
+      "rackId": "B-36",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Kim khí",
+      "capacity": "87%",
+      "boxHeight": 0.68,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0174",
+      "rackId": "B-36",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "64%",
+      "boxHeight": 0.63,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0175",
+      "rackId": "B-36",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "60%",
+      "boxHeight": 0.92,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0176",
+      "rackId": "B-36",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Điện tử",
+      "capacity": "96%",
+      "boxHeight": 0.86,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0177",
+      "rackId": "B-36",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "May mặc",
+      "capacity": "84%",
+      "boxHeight": 0.61,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0178",
+      "rackId": "B-37",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Dược phẩm",
+      "capacity": "85%",
+      "boxHeight": 0.97,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0179",
+      "rackId": "B-37",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "61%",
+      "boxHeight": 0.62,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0180",
+      "rackId": "B-37",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Kim khí",
+      "capacity": "67%",
+      "boxHeight": 0.47,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0181",
+      "rackId": "B-37",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "93%",
+      "boxHeight": 0.55,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0182",
+      "rackId": "B-37",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "89%",
+      "boxHeight": 0.6,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0183",
+      "rackId": "C-38",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "May mặc",
+      "capacity": "94%",
+      "boxHeight": 0.85,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0184",
+      "rackId": "C-38",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thực phẩm",
+      "capacity": "91%",
+      "boxHeight": 0.39,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0185",
+      "rackId": "C-38",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thiết bị",
+      "capacity": "86%",
+      "boxHeight": 0.82,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0186",
+      "rackId": "C-38",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thực phẩm",
+      "capacity": "86%",
+      "boxHeight": 0.69,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0187",
+      "rackId": "C-38",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "May mặc",
+      "capacity": "85%",
+      "boxHeight": 0.79,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0188",
+      "rackId": "C-39",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Kim khí",
+      "capacity": "64%",
+      "boxHeight": 0.41,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0189",
+      "rackId": "C-39",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thực phẩm",
+      "capacity": "69%",
+      "boxHeight": 0.73,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0190",
+      "rackId": "C-39",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Kim khí",
+      "capacity": "83%",
+      "boxHeight": 0.85,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0191",
+      "rackId": "C-39",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "84%",
+      "boxHeight": 0.99,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0192",
+      "rackId": "C-39",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "May mặc",
+      "capacity": "77%",
+      "boxHeight": 1.0,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0193",
+      "rackId": "C-40",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thiết bị",
+      "capacity": "81%",
+      "boxHeight": 1.02,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0194",
+      "rackId": "C-40",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "67%",
+      "boxHeight": 0.46,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0195",
+      "rackId": "C-40",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thực phẩm",
+      "capacity": "86%",
+      "boxHeight": 0.8,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0196",
+      "rackId": "C-40",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Điện tử",
+      "capacity": "91%",
+      "boxHeight": 0.54,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0197",
+      "rackId": "C-40",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "May mặc",
+      "capacity": "83%",
+      "boxHeight": 0.91,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0198",
+      "rackId": "A-41",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Điện tử",
+      "capacity": "71%",
+      "boxHeight": 1.02,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0199",
+      "rackId": "A-41",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Dược phẩm",
+      "capacity": "64%",
+      "boxHeight": 0.94,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0200",
+      "rackId": "A-41",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thiết bị",
+      "capacity": "60%",
+      "boxHeight": 0.55,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0201",
+      "rackId": "A-41",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thực phẩm",
+      "capacity": "79%",
+      "boxHeight": 0.89,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0202",
+      "rackId": "A-42",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "80%",
+      "boxHeight": 0.99,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0203",
+      "rackId": "A-42",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "85%",
+      "boxHeight": 0.4,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0204",
+      "rackId": "A-42",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Kim khí",
+      "capacity": "87%",
+      "boxHeight": 0.7,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0205",
+      "rackId": "A-43",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thực phẩm",
+      "capacity": "72%",
+      "boxHeight": 0.48,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0206",
+      "rackId": "A-43",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Kim khí",
+      "capacity": "99%",
+      "boxHeight": 0.72,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0207",
+      "rackId": "A-43",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thực phẩm",
+      "capacity": "91%",
+      "boxHeight": 0.45,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0208",
+      "rackId": "A-43",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Kim khí",
+      "capacity": "78%",
+      "boxHeight": 0.53,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0209",
+      "rackId": "A-43",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Kim khí",
+      "capacity": "76%",
+      "boxHeight": 0.44,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0210",
+      "rackId": "B-44",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thiết bị",
+      "capacity": "98%",
+      "boxHeight": 0.83,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0211",
+      "rackId": "B-44",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thực phẩm",
+      "capacity": "63%",
+      "boxHeight": 0.44,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0212",
+      "rackId": "B-44",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Điện tử",
+      "capacity": "83%",
+      "boxHeight": 0.75,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0213",
+      "rackId": "B-44",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Kim khí",
+      "capacity": "74%",
+      "boxHeight": 0.81,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0214",
+      "rackId": "B-44",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "84%",
+      "boxHeight": 0.61,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0215",
+      "rackId": "B-44",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Dược phẩm",
+      "capacity": "86%",
+      "boxHeight": 0.53,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0216",
+      "rackId": "B-45",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thực phẩm",
+      "capacity": "90%",
+      "boxHeight": 0.75,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0217",
+      "rackId": "B-45",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "61%",
+      "boxHeight": 0.56,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0218",
+      "rackId": "B-45",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thiết bị",
+      "capacity": "60%",
+      "boxHeight": 0.95,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0219",
+      "rackId": "B-45",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thực phẩm",
+      "capacity": "65%",
+      "boxHeight": 0.79,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0220",
+      "rackId": "C-46",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Kim khí",
+      "capacity": "76%",
+      "boxHeight": 0.6,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0221",
+      "rackId": "C-46",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thực phẩm",
+      "capacity": "95%",
+      "boxHeight": 0.48,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0222",
+      "rackId": "C-46",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thực phẩm",
+      "capacity": "70%",
+      "boxHeight": 0.81,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0223",
+      "rackId": "C-46",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Kim khí",
+      "capacity": "70%",
+      "boxHeight": 0.87,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0224",
+      "rackId": "C-46",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "81%",
+      "boxHeight": 0.58,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0225",
+      "rackId": "C-47",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Điện tử",
+      "capacity": "68%",
+      "boxHeight": 0.99,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0226",
+      "rackId": "C-47",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "73%",
+      "boxHeight": 0.39,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0227",
+      "rackId": "C-47",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Dược phẩm",
+      "capacity": "75%",
+      "boxHeight": 0.84,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0228",
+      "rackId": "C-47",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thực phẩm",
+      "capacity": "75%",
+      "boxHeight": 0.86,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0229",
+      "rackId": "C-47",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thực phẩm",
+      "capacity": "94%",
+      "boxHeight": 0.75,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0230",
+      "rackId": "C-47",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "64%",
+      "boxHeight": 0.39,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0231",
+      "rackId": "C-48",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thiết bị",
+      "capacity": "63%",
+      "boxHeight": 0.93,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0232",
+      "rackId": "C-48",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thực phẩm",
+      "capacity": "75%",
+      "boxHeight": 0.58,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0233",
+      "rackId": "C-48",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Dược phẩm",
+      "capacity": "63%",
+      "boxHeight": 0.79,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0234",
+      "rackId": "C-48",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thiết bị",
+      "capacity": "74%",
+      "boxHeight": 1.0,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0235",
+      "rackId": "C-48",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "May mặc",
+      "capacity": "64%",
+      "boxHeight": 0.55,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0236",
+      "rackId": "C-48",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thực phẩm",
+      "capacity": "67%",
+      "boxHeight": 0.88,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0237",
+      "rackId": "A-49",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thiết bị",
+      "capacity": "94%",
+      "boxHeight": 0.79,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0238",
+      "rackId": "A-49",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "77%",
+      "boxHeight": 0.58,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0239",
+      "rackId": "A-49",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thiết bị",
+      "capacity": "80%",
+      "boxHeight": 0.58,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0240",
+      "rackId": "A-49",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thiết bị",
+      "capacity": "93%",
+      "boxHeight": 0.43,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0241",
+      "rackId": "A-50",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Kim khí",
+      "capacity": "78%",
+      "boxHeight": 0.74,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0242",
+      "rackId": "A-50",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "96%",
+      "boxHeight": 0.75,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0243",
+      "rackId": "A-50",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Dược phẩm",
+      "capacity": "98%",
+      "boxHeight": 0.67,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0244",
+      "rackId": "A-50",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thực phẩm",
+      "capacity": "80%",
+      "boxHeight": 0.49,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0245",
+      "rackId": "A-50",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "80%",
+      "boxHeight": 0.78,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0246",
+      "rackId": "A-50",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Kim khí",
+      "capacity": "76%",
+      "boxHeight": 0.6,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0247",
+      "rackId": "A-51",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thực phẩm",
+      "capacity": "73%",
+      "boxHeight": 0.74,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0248",
+      "rackId": "A-51",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Dược phẩm",
+      "capacity": "73%",
+      "boxHeight": 0.76,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0249",
+      "rackId": "A-51",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Dược phẩm",
+      "capacity": "83%",
+      "boxHeight": 0.99,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0250",
+      "rackId": "A-51",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thiết bị",
+      "capacity": "92%",
+      "boxHeight": 0.82,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0251",
+      "rackId": "A-51",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Kim khí",
+      "capacity": "80%",
+      "boxHeight": 0.39,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0252",
+      "rackId": "B-52",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thiết bị",
+      "capacity": "97%",
+      "boxHeight": 0.7,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0253",
+      "rackId": "B-52",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Dược phẩm",
+      "capacity": "63%",
+      "boxHeight": 0.93,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0254",
+      "rackId": "B-52",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thiết bị",
+      "capacity": "95%",
+      "boxHeight": 0.78,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0255",
+      "rackId": "B-52",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Dược phẩm",
+      "capacity": "67%",
+      "boxHeight": 0.83,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0256",
+      "rackId": "B-52",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "61%",
+      "boxHeight": 0.62,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0257",
+      "rackId": "B-53",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "90%",
+      "boxHeight": 0.89,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0258",
+      "rackId": "B-53",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "98%",
+      "boxHeight": 0.89,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0259",
+      "rackId": "B-53",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thiết bị",
+      "capacity": "87%",
+      "boxHeight": 0.75,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0260",
+      "rackId": "B-53",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Kim khí",
+      "capacity": "80%",
+      "boxHeight": 0.65,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0261",
+      "rackId": "B-53",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Dược phẩm",
+      "capacity": "94%",
+      "boxHeight": 0.41,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0262",
+      "rackId": "B-53",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thực phẩm",
+      "capacity": "88%",
+      "boxHeight": 0.72,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0263",
+      "rackId": "C-54",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Dược phẩm",
+      "capacity": "93%",
+      "boxHeight": 0.44,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0264",
+      "rackId": "C-54",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thiết bị",
+      "capacity": "97%",
+      "boxHeight": 0.65,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0265",
+      "rackId": "C-54",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "May mặc",
+      "capacity": "75%",
+      "boxHeight": 0.43,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0266",
+      "rackId": "C-54",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thực phẩm",
+      "capacity": "93%",
+      "boxHeight": 0.8,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0267",
+      "rackId": "C-55",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Điện tử",
+      "capacity": "71%",
+      "boxHeight": 0.92,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0268",
+      "rackId": "C-55",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "77%",
+      "boxHeight": 0.38,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0269",
+      "rackId": "C-55",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Kim khí",
+      "capacity": "64%",
+      "boxHeight": 0.57,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0270",
+      "rackId": "C-55",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "May mặc",
+      "capacity": "76%",
+      "boxHeight": 0.9,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0271",
+      "rackId": "C-55",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "83%",
+      "boxHeight": 0.39,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0272",
+      "rackId": "C-56",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Dược phẩm",
+      "capacity": "71%",
+      "boxHeight": 0.38,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0273",
+      "rackId": "C-56",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Dược phẩm",
+      "capacity": "86%",
+      "boxHeight": 0.44,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0274",
+      "rackId": "C-56",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Điện tử",
+      "capacity": "75%",
+      "boxHeight": 0.69,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0275",
+      "rackId": "C-56",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "89%",
+      "boxHeight": 0.61,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0276",
+      "rackId": "A-57",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thiết bị",
+      "capacity": "65%",
+      "boxHeight": 0.61,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0277",
+      "rackId": "A-57",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "99%",
+      "boxHeight": 0.69,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0278",
+      "rackId": "A-57",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thực phẩm",
+      "capacity": "88%",
+      "boxHeight": 0.99,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0279",
+      "rackId": "A-57",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Điện tử",
+      "capacity": "72%",
+      "boxHeight": 0.58,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0280",
+      "rackId": "A-58",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "61%",
+      "boxHeight": 0.8,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0281",
+      "rackId": "A-58",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thiết bị",
+      "capacity": "70%",
+      "boxHeight": 0.9,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0282",
+      "rackId": "A-58",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "95%",
+      "boxHeight": 0.63,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0283",
+      "rackId": "A-58",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "74%",
+      "boxHeight": 0.9,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0284",
+      "rackId": "A-58",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Kim khí",
+      "capacity": "63%",
+      "boxHeight": 0.77,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0285",
+      "rackId": "A-58",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thiết bị",
+      "capacity": "64%",
+      "boxHeight": 0.59,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0286",
+      "rackId": "A-59",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Kim khí",
+      "capacity": "66%",
+      "boxHeight": 0.67,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0287",
+      "rackId": "A-59",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Kim khí",
+      "capacity": "70%",
+      "boxHeight": 1.02,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0288",
+      "rackId": "A-59",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Kim khí",
+      "capacity": "74%",
+      "boxHeight": 0.9,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0289",
+      "rackId": "A-59",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Dược phẩm",
+      "capacity": "93%",
+      "boxHeight": 0.82,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0290",
+      "rackId": "A-59",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thực phẩm",
+      "capacity": "69%",
+      "boxHeight": 0.8,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0291",
+      "rackId": "A-59",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Dược phẩm",
+      "capacity": "87%",
+      "boxHeight": 1.0,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0292",
+      "rackId": "B-60",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Dược phẩm",
+      "capacity": "81%",
+      "boxHeight": 0.64,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0293",
+      "rackId": "B-60",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thực phẩm",
+      "capacity": "61%",
+      "boxHeight": 0.5,
+      "colorBucket": 3
+    },
+    {
+      "id": "PAL-0294",
+      "rackId": "B-60",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "90%",
+      "boxHeight": 0.84,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0295",
+      "rackId": "B-60",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "68%",
+      "boxHeight": 0.47,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0296",
+      "rackId": "B-60",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thực phẩm",
+      "capacity": "92%",
+      "boxHeight": 1.01,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0297",
+      "rackId": "B-61",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Thực phẩm",
+      "capacity": "81%",
+      "boxHeight": 0.57,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0298",
+      "rackId": "B-61",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Dược phẩm",
+      "capacity": "91%",
+      "boxHeight": 0.71,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0299",
+      "rackId": "B-61",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "May mặc",
+      "capacity": "91%",
+      "boxHeight": 0.4,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0300",
+      "rackId": "B-61",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "92%",
+      "boxHeight": 0.74,
+      "colorBucket": 5
+    },
+    {
+      "id": "PAL-0301",
+      "rackId": "B-61",
+      "level": 3,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thực phẩm",
+      "capacity": "72%",
+      "boxHeight": 1.03,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0302",
+      "rackId": "C-62",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Kim khí",
+      "capacity": "92%",
+      "boxHeight": 0.43,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0303",
+      "rackId": "C-62",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "78%",
+      "boxHeight": 0.72,
+      "colorBucket": 1
+    },
+    {
+      "id": "PAL-0304",
+      "rackId": "C-62",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Dược phẩm",
+      "capacity": "77%",
+      "boxHeight": 0.97,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0305",
+      "rackId": "C-63",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Dược phẩm",
+      "capacity": "72%",
+      "boxHeight": 0.84,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0306",
+      "rackId": "C-63",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Thực phẩm",
+      "capacity": "70%",
+      "boxHeight": 0.79,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0307",
+      "rackId": "C-63",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "84%",
+      "boxHeight": 0.44,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0308",
+      "rackId": "C-63",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Dược phẩm",
+      "capacity": "86%",
+      "boxHeight": 0.85,
+      "colorBucket": 2
+    },
+    {
+      "id": "PAL-0309",
+      "rackId": "C-64",
+      "level": 1,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Điện tử",
+      "capacity": "63%",
+      "boxHeight": 1.0,
+      "colorBucket": 0
+    },
+    {
+      "id": "PAL-0310",
+      "rackId": "C-64",
+      "level": 1,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "May mặc",
+      "capacity": "90%",
+      "boxHeight": 0.65,
+      "colorBucket": 4
+    },
+    {
+      "id": "PAL-0311",
+      "rackId": "C-64",
+      "level": 2,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "85%",
+      "boxHeight": 0.58,
+      "colorBucket": 7
+    },
+    {
+      "id": "PAL-0312",
+      "rackId": "C-64",
+      "level": 2,
+      "slot": "right",
+      "offsetX": 0.62,
+      "goods": "Đồ gia dụng",
+      "capacity": "78%",
+      "boxHeight": 0.83,
+      "colorBucket": 6
+    },
+    {
+      "id": "PAL-0313",
+      "rackId": "C-64",
+      "level": 3,
+      "slot": "left",
+      "offsetX": -0.62,
+      "goods": "Nhựa hóa chất",
+      "capacity": "78%",
+      "boxHeight": 0.6,
+      "colorBucket": 6
+    }
+  ]
+}

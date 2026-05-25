@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Smart Warehouse 3D – Bản Đồ Kho Thông Minh</title>
+  <meta name="description" content="Trực quan hóa kho hàng 3D thông minh – quản lý kệ, pallet, khu vực và robot AGV."/>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="loading">
+  <div class="ld-icon">🏭</div>
+  <div class="ld-title">Smart Warehouse 3D</div>
+  <div class="ld-sub">Đang khởi tạo bản đồ kho...</div>
+  <div class="ld-bar-bg"><div class="ld-bar" id="ld-bar"></div></div>
+</div>
+
+<div id="c"></div>
+
+<div id="topbar">
+  <div class="logo">
+    <div class="logo-icon">🏭</div>
+    <div>
+      <div class="logo-name">Smart Warehouse 3D</div>
+      <div class="logo-sub">Bản đồ kho thông minh</div>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="stat"><div class="stat-v" id="sv-racks">0</div><div class="stat-l">Kệ hàng</div></div>
+    <div class="stat"><div class="stat-v" id="sv-pallets">0</div><div class="stat-l">Pallet</div></div>
+    <div class="stat"><div class="stat-v" id="sv-cap">0%</div><div class="stat-l">Sử dụng</div></div>
+    <div class="stat"><div class="stat-v" id="sv-area">4800 m²</div><div class="stat-l">Diện tích</div></div>
+  </div>
+  <div class="acts">
+    <button class="btn" id="b-edit" onclick="toggleEditMode()">🛠️ Map Editor</button>
+    <button class="btn on" id="bv-iso" onclick="camView('iso')">Isometric</button>
+    <button class="btn" id="bv-top" onclick="camView('top')">Trên xuống</button>
+    <button class="btn" id="bv-front" onclick="camView('front')">Mặt trước</button>
+    <button class="btn" id="bv-side" onclick="camView('side')">Mặt bên</button>
+    <button class="btn" id="b-anim" onclick="toggleAnim()">⏸ Robots</button>
+    <button class="btn" id="b-route" onclick="toggleRoutePanel()">📦 Lộ trình</button>
+  </div>
+</div>
+
+<div id="sb-tog" onclick="toggleSb()">❮</div>
+
+<div id="sb">
+  <div class="sec">
+    <div class="sec-t">Khu vực</div>
+    <div class="zgrid">
+      <div class="zc on" id="z-all" onclick="filterZone('all')"><div class="zdot" style="background:var(--accent)"></div><div class="zn">Tất cả</div><div class="zk" id="zk-all">– kệ</div></div>
+      <div class="zc" id="z-A" onclick="filterZone('A')"><div class="zdot" style="background:var(--green)"></div><div class="zn">Khu A</div><div class="zk" id="zk-A">– kệ</div></div>
+      <div class="zc" id="z-B" onclick="filterZone('B')"><div class="zdot" style="background:var(--yellow)"></div><div class="zn">Khu B</div><div class="zk" id="zk-B">– kệ</div></div>
+      <div class="zc" id="z-C" onclick="filterZone('C')"><div class="zdot" style="background:var(--red)"></div><div class="zn">Khu C</div><div class="zk" id="zk-C">– kệ</div></div>
+    </div>
+  </div>
+  <div class="sec">
+    <div class="sec-t">Hiển thị</div>
+    <label class="chk"><input type="checkbox" id="ck-floor" checked onchange="layerToggle('floor')"> Sàn nhà</label>
+    <label class="chk"><input type="checkbox" id="ck-walls" checked onchange="layerToggle('walls')"> Tường & cột</label>
+    <label class="chk"><input type="checkbox" id="ck-racks" checked onchange="layerToggle('racks')"> Kệ hàng</label>
+    <label class="chk"><input type="checkbox" id="ck-pallets" checked onchange="layerToggle('pallets')"> Pallet & hàng hóa</label>
+    <label class="chk"><input type="checkbox" id="ck-robots" checked onchange="layerToggle('robots')"> Robot AGV</label>
+    <label class="chk"><input type="checkbox" id="ck-grid" onchange="layerToggle('grid')"> Lưới định vị</label>
+  </div>
+  <div class="sec">
+    <div class="sec-t">Ánh sáng & Hiệu ứng</div>
+    <div class="row"><span class="lbl">Độ sáng</span><span class="val" id="vbright">80%</span></div>
+    <input type="range" min="10" max="100" value="80" oninput="setBright(this.value)">
+    <div class="row"><span class="lbl">Sương mù</span><span class="val" id="vfog">30%</span></div>
+    <input type="range" min="0" max="100" value="30" oninput="setFog(this.value)">
+    <div class="row"><span class="lbl">Tốc độ robot</span><span class="val" id="vspeed">1.0x</span></div>
+    <input type="range" min="1" max="10" value="5" oninput="setSpeed(this.value)">
+  </div>
+  <div class="sec">
+    <div class="sec-t">Chú thích</div>
+    <div class="leg"><div class="leg-box" style="background:#34d399"></div><span class="leg-t">Khu A – Hàng nhanh</span></div>
+    <div class="leg"><div class="leg-box" style="background:#fbbf24"></div><span class="leg-t">Khu B – Hàng vừa</span></div>
+    <div class="leg"><div class="leg-box" style="background:#f87171"></div><span class="leg-t">Khu C – Hàng chậm</span></div>
+    <div class="leg"><div class="leg-box" style="background:#e8d59a"></div><span class="leg-t">Pallet có hàng</span></div>
+    <div class="leg"><div class="leg-box" style="background:#555"></div><span class="leg-t">Pallet trống</span></div>
+    <div class="leg"><div class="leg-box" style="background:#22d3ee;border-radius:50%"></div><span class="leg-t">Robot AGV</span></div>
+  </div>
+  <div class="sec" style="border:none">
+    <div class="sec-t">Thông tin</div>
+    <div style="font-size:11px;color:var(--muted);line-height:1.7">Kho thông minh AGV tự động.<br>Click vào kệ để xem chi tiết hàng hóa.</div>
+  </div>
+</div>
+
+<div id="tt">
+  <div class="tt-title" id="tt-name">Kệ A-01</div>
+  <div class="tt-row"><span class="tt-k">Khu vực</span><span class="tt-v" id="tt-zone">–</span></div>
+  <div class="tt-row"><span class="tt-k">Tầng</span><span class="tt-v" id="tt-lv">–</span></div>
+  <div class="tt-row"><span class="tt-k">Trạng thái</span><span class="tt-v" id="tt-st">–</span></div>
+  <div class="tt-row"><span class="tt-k">Hàng hóa</span><span class="tt-v" id="tt-g">–</span></div>
+  <div class="tt-row"><span class="tt-k">Công suất</span><span class="tt-v" id="tt-cp">–</span></div>
+</div>
+
+<div id="mm">
+  <canvas id="mmc" width="140" height="100"></canvas>
+  <div class="mm-lbl">Sơ đồ</div>
+</div>
+
+<!-- ── Route Planner Panel ──────────────────────────────────────────────── -->
+<div id="route-panel">
+  <div class="rp-head">
+    <h3>📦 Lập lộ trình lấy hàng</h3>
+    <button class="rp-close" onclick="toggleRoutePanel()">✕</button>
+  </div>
+  <div class="rp-body">
+    <div class="rp-mode-hint" id="rp-hint">Bật chế độ chọn rồi click vào kệ để thêm điểm dừng</div>
+    <button class="rp-btn rp-btn-secondary" id="btn-sel-mode" style="margin-bottom:10px" onclick="toggleSelMode()">🎯 Bật chế độ chọn kệ</button>
+    <div class="rp-sec-t">Điểm xuất phát & kết thúc</div>
+    <div class="rp-start"><div class="rp-start-dot"></div><span>Cửa xuất hàng (Loading Dock)</span></div>
+    <div class="rp-sec-t">Các kệ cần lấy hàng (<span id="rp-count">0</span> điểm)</div>
+    <div id="rp-items"><div class="rp-empty">Chưa có điểm dừng nào</div></div>
+    <div id="rp-result" style="display:none">
+      <div class="rp-sec-t">Kết quả tối ưu</div>
+      <div class="rp-result">
+        <div class="rp-result-row"><span class="rp-result-label">Tổng quãng đường</span><span class="rp-result-val" id="r-dist">–</span></div>
+        <div class="rp-result-row"><span class="rp-result-label">Thời gian ước tính</span><span class="rp-result-val" id="r-time">–</span></div>
+        <div class="rp-result-row"><span class="rp-result-label">Số điểm dừng</span><span class="rp-result-val" id="r-stops">–</span></div>
+      </div>
+      <div class="rp-sec-t">Lộ trình chi tiết</div>
+      <div id="rp-steps" class="rp-steps"></div>
+    </div>
+  </div>
+  <div class="rp-foot">
+    <button class="rp-btn rp-btn-primary" id="btn-calc" onclick="calcRoute()" disabled>⚡ Tính đường ngắn nhất</button>
+    <div id="rp-sim">
+      <div class="rp-sim-label"><span class="rp-sim-icon">🚶</span><span id="rp-sim-status">Chuẩn bị...</span></div>
+      <div class="rp-sim-rack" id="rp-sim-rack">–</div>
+      <div class="rp-sim-sub" id="rp-sim-sub"></div>
+      <div class="rp-sim-pbg"><div class="rp-sim-pbar" id="rp-sim-pbar" style="width:0%"></div></div>
+      <div class="rp-sim-stops" id="rp-sim-stops">0 / 0 điểm</div>
+    </div>
+    <div style="display:flex;gap:6px;margin-bottom:6px">
+      <button class="rp-btn rp-btn-secondary" id="btn-anim-route" onclick="animRoute()" disabled style="flex:1">▶ Bắt đầu mô phỏng</button>
+      <button class="rp-btn rp-btn-pause" id="btn-pause" onclick="pauseRoute()" style="display:none;flex:0 0 80px">⏸ Tạm</button>
+    </div>
+    <button class="rp-btn rp-btn-danger" onclick="clearRoute()">🗑 Xóa lộ trình</button>
+  </div>
+</div>
+
+<!-- ── Map Editor Panel ─────────────────────────────────────────────────── -->
+<div id="editor-panel" class="hide">
+  <div class="ed-head">
+    <div class="ed-head-left">
+      <div class="ed-icon">🛠️</div>
+      <div>
+        <div class="ed-title">Map Editor</div>
+        <div class="ed-sub">Chỉnh sửa layout kho hàng</div>
+      </div>
+    </div>
+    <button class="ed-close" onclick="toggleEditMode()" title="Đóng">✕</button>
+  </div>
+
+  <div class="ed-body">
+    <!-- Tool selector -->
+    <div class="ed-sec-t">Công cụ</div>
+    <div class="ed-tools">
+      <button class="ed-tool on" id="btn-ed-add" title="Thêm kệ">
+        <span class="ed-tool-icon">➕</span>
+        <span>Thêm kệ</span>
+      </button>
+      <button class="ed-tool" id="btn-ed-del" title="Xóa kệ">
+        <span class="ed-tool-icon">🗑️</span>
+        <span>Xóa kệ</span>
+      </button>
+    </div>
+
+    <!-- Rack config (shown in add mode) -->
+    <div id="ed-add-cfg">
+      <div class="ed-sec-t" style="margin-top:12px">Loại kệ</div>
+      <select id="ed-type" class="ed-select">
+        <option value="standard">Standard (2.6 × 1.0 × 7m)</option>
+        <option value="wide">Wide (3.6 × 1.2 × 7m)</option>
+        <option value="tall">Tall (2.6 × 1.0 × 10m)</option>
+        <option value="compact">Compact (2.0 × 0.8 × 5m)</option>
+      </select>
+
+      <div class="ed-sec-t" style="margin-top:10px">Khu vực</div>
+      <div class="ed-zones">
+        <button class="ed-zone on" id="ez-A" onclick="setEdZone('A')">
+          <span class="ez-dot" style="background:#34d399"></span>Khu A
+        </button>
+        <button class="ed-zone" id="ez-B" onclick="setEdZone('B')">
+          <span class="ez-dot" style="background:#fbbf24"></span>Khu B
+        </button>
+        <button class="ed-zone" id="ez-C" onclick="setEdZone('C')">
+          <span class="ez-dot" style="background:#f87171"></span>Khu C
+        </button>
+      </div>
+
+      <div class="ed-hint">
+        <span class="ed-hint-icon">⌨️</span>
+        <div>
+          <div>Nhấn <kbd class="ed-kbd">R</kbd> để xoay kệ 90°</div>
+          <div id="ed-rot-label" class="ed-rot-label">Góc xoay: 0°</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Delete mode hint -->
+    <div id="ed-del-hint" style="display:none">
+      <div class="ed-hint ed-hint-danger">
+        <span class="ed-hint-icon">🖱️</span>
+        <div>Click vào kệ để xoá khỏi bản đồ</div>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="ed-stats">
+      <div class="ed-stat">
+        <div class="ed-stat-v" id="ed-st-racks">0</div>
+        <div class="ed-stat-l">Tổng kệ</div>
+      </div>
+      <div class="ed-stat">
+        <div class="ed-stat-v" id="ed-st-a" style="color:#34d399">0</div>
+        <div class="ed-stat-l">Khu A</div>
+      </div>
+      <div class="ed-stat">
+        <div class="ed-stat-v" id="ed-st-b" style="color:#d97706">0</div>
+        <div class="ed-stat-l">Khu B</div>
+      </div>
+      <div class="ed-stat">
+        <div class="ed-stat-v" id="ed-st-c" style="color:#dc2626">0</div>
+        <div class="ed-stat-l">Khu C</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ed-foot">
+    <div class="ed-sec-t">Thao tác</div>
+    <button class="ed-btn ed-btn-secondary" id="btn-ed-undo">
+      ↩ Hoàn tác (Undo)
+    </button>
+    <button class="ed-btn ed-btn-danger" id="btn-ed-clear">
+      🧹 Xóa tất cả kệ
+    </button>
+    <div class="ed-sec-t" style="margin-top:8px">Xuất dữ liệu</div>
+    <button class="ed-btn ed-btn-export" id="btn-ed-export">
+      💾 Xuất database.json
+    </button>
+    <button class="ed-btn ed-btn-export" id="btn-ed-export-map">
+      🗺 Xuất mapData.json
+    </button>
+  </div>
+</div>
+
+<!-- Editor notification toast -->
+<div id="ed-notif"></div>
+
+<div id="hints">
+  <div class="h"><kbd>Kéo chuột</kbd> Xoay</div>
+  <div class="h"><kbd>Scroll</kbd> Zoom</div>
+  <div class="h"><kbd>WASD / ↑↓←→</kbd> Di chuyển</div>
+  <div class="h"><kbd>Q / E</kbd> Xoay góc nhìn</div>
+  <div class="h"><kbd>Z / X</kbd> Zoom in/out</div>
+  <div class="h"><kbd>Shift</kbd> Tăng tốc ×3</div>
+  <div class="h"><kbd>Space</kbd> Reset góc nhìn</div>
+  <div id="hint-edit-mode" class="h" style="display:none"><kbd>R</kbd> Xoay kệ</div>
+  <div class="h"><kbd>Click</kbd> Chọn kệ</div>
+  <button class="h h-btn" onclick="document.getElementById('kb-help').classList.toggle('open')" title="Xem phím tắt">⌨️ Phím tắt</button>
+</div>
+
+<!-- Keyboard Help Overlay -->
+<div id="kb-help">
+  <div class="kb-head">
+    <span>⌨️ Phím điều khiển camera</span>
+    <button class="kb-close" onclick="document.getElementById('kb-help').classList.remove('open')">✕</button>
+  </div>
+  <div class="kb-body">
+    <div class="kb-section">Di chuyển</div>
+    <div class="kb-row"><kbd>W</kbd> / <kbd>↑</kbd> <span>Tiến vào kho</span></div>
+    <div class="kb-row"><kbd>S</kbd> / <kbd>↓</kbd> <span>Lùi ra ngoài</span></div>
+    <div class="kb-row"><kbd>A</kbd> / <kbd>←</kbd> <span>Qua trái</span></div>
+    <div class="kb-row"><kbd>D</kbd> / <kbd>→</kbd> <span>Qua phải</span></div>
+    <div class="kb-section">Xoay &amp; Zoom</div>
+    <div class="kb-row"><kbd>Q</kbd> <span>Xoay góc nhìn sang trái</span></div>
+    <div class="kb-row"><kbd>E</kbd> <span>Xoay góc nhìn sang phải</span></div>
+    <div class="kb-row"><kbd>Z</kbd> / <kbd>PgUp</kbd> <span>Zoom vào</span></div>
+    <div class="kb-row"><kbd>X</kbd> / <kbd>PgDn</kbd> <span>Zoom ra</span></div>
+    <div class="kb-row"><kbd>Scroll</kbd> <span>Zoom nhanh (chuột)</span></div>
+    <div class="kb-section">Khác</div>
+    <div class="kb-row"><kbd>Shift</kbd> + phím <span>Tăng tốc ×3</span></div>
+    <div class="kb-row"><kbd>Space</kbd> <span>Quay về góc nhìn Isometric</span></div>
+    <div class="kb-row"><kbd>Kéo chuột trái</kbd> <span>Xoay tự do</span></div>
+    <div class="kb-row"><kbd>Kéo chuột phải</kbd> <span>Di chuyển ngang</span></div>
+  </div>
+</div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
